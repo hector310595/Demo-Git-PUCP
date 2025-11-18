@@ -799,6 +799,142 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "DisplayEInk:_1"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "_1_0_1"
+				(rectangle
+					(start -8.89 5.08)
+					(end 3.81 -6.35)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "_1_1_1"
+				(pin bidirectional line
+					(at -11.43 -1.27 0)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "CLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 7.62 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 -8.89 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 6.35 -1.27 180)
+					(length 2.54)
+					(name "RST"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Jumper:SolderJumper_2_Open"
 			(pin_numbers
 				(hide yes)
@@ -3036,6 +3172,26 @@
 		)
 		(uuid "d2e43be1-27cf-47c9-9013-f8a1ae9985b1")
 	)
+	(text_box "Display\n"
+		(exclude_from_sim no)
+		(at 124.46 134.62 0)
+		(size 52.07 33.02)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "2f6a6c33-8f7f-4812-a64c-f8550931b18a")
+	)
 	(junction
 		(at 43.18 54.61)
 		(diameter 0)
@@ -3135,10 +3291,6 @@
 	(no_connect
 		(at 245.11 97.79)
 		(uuid "2aba2c46-7c90-4586-b39a-aa80308dffac")
-	)
-	(no_connect
-		(at 166.37 97.79)
-		(uuid "2c6678c9-ff4a-49a6-a15e-2e55e72f1ab8")
 	)
 	(no_connect
 		(at 173.99 97.79)
@@ -3279,6 +3431,16 @@
 			(type default)
 		)
 		(uuid "02401a34-96fc-439a-bfb1-ace0ab1e96e4")
+	)
+	(wire
+		(pts
+			(xy 156.21 104.14) (xy 166.37 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0368093f-bb02-4871-be16-cb60d9917f49")
 	)
 	(wire
 		(pts
@@ -3539,6 +3701,16 @@
 			(type default)
 		)
 		(uuid "6766310a-6867-401b-b3b1-bb4ae3255363")
+	)
+	(wire
+		(pts
+			(xy 137.16 151.13) (xy 142.24 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "690a9a9d-dca1-4d31-a0f2-6d22cdaaece6")
 	)
 	(wire
 		(pts
@@ -3822,6 +3994,16 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 104.14) (xy 166.37 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce7da7fc-b25d-4317-9517-bdc2483a9519")
+	)
+	(wire
+		(pts
 			(xy 63.5 135.89) (xy 63.5 132.08)
 		)
 		(stroke
@@ -4000,6 +4182,16 @@
 		)
 		(uuid "2e8a32e1-a633-4305-b16b-bc9aefd75198")
 	)
+	(label "LORA_RST"
+		(at 156.21 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "34509bc2-23e4-41d1-9c71-be92dae631e2")
+	)
 	(label "USB_D+"
 		(at 39.37 59.69 0)
 		(effects
@@ -4039,6 +4231,16 @@
 			(justify left bottom)
 		)
 		(uuid "5c6020b9-5f8e-40bd-9b5e-3e7a6e7a7efa")
+	)
+	(label "LORA_RST"
+		(at 160.02 151.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6300b038-6c68-44b4-af1e-d500c67bb0e6")
 	)
 	(label "USB_D-"
 		(at 39.37 62.23 0)
@@ -4149,6 +4351,16 @@
 			(justify left bottom)
 		)
 		(uuid "fa9f7ad1-46a3-4c44-adc0-eac7f88924c0")
+	)
+	(label "CLK"
+		(at 137.16 151.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ff7d30e3-f8b3-496b-9d02-839c50ab60e9")
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
@@ -4410,6 +4622,72 @@
 			(project "DemoGit"
 				(path "/47592ec3-9c69-46c5-a8c2-f085c078fc65"
 					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 151.13 158.75 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "24cb5ced-1226-4c24-8a21-7b7330615bf5")
+		(property "Reference" "#PWR019"
+			(at 151.13 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 151.13 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 151.13 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 151.13 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0f6bedd7-223f-4946-82cf-2795c5d3ec16")
+		)
+		(instances
+			(project "DemoGit"
+				(path "/47592ec3-9c69-46c5-a8c2-f085c078fc65"
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -6956,6 +7234,80 @@
 		)
 	)
 	(symbol
+		(lib_id "DisplayEInk:_1")
+		(at 153.67 149.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e350748f-acc7-48be-ad44-c703891720b0")
+		(property "Reference" "U4"
+			(at 160.02 144.7098 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "~"
+			(at 160.02 147.2498 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 153.67 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 153.67 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "a6390ef6-5aec-45ea-b889-1e6c5c4a230e")
+		)
+		(pin "CLK"
+			(uuid "d6c03e00-98a9-4935-a72d-1026934587e6")
+		)
+		(pin "1"
+			(uuid "c0f04c4f-63a9-41fd-988f-81257747ee53")
+		)
+		(pin "2"
+			(uuid "32bf1f4c-0055-4079-a608-7d370250419a")
+		)
+		(instances
+			(project ""
+				(path "/47592ec3-9c69-46c5-a8c2-f085c078fc65"
+					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 48.26 62.23 0)
 		(unit 1)
@@ -7016,6 +7368,108 @@
 			(project "DemoGit"
 				(path "/47592ec3-9c69-46c5-a8c2-f085c078fc65"
 					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 151.13 142.24 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f67f6fa1-ed08-4650-a278-ce39dd1c0061")
+		(property "Reference" "#PWR018"
+			(at 151.13 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "3V3"
+			(at 151.13 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 151.13 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 151.13 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 151.13 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 151.13 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier" ""
+			(at 151.13 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Link" ""
+			(at 151.13 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ccff1eac-21bc-49f6-93e9-b9de952b8351")
+		)
+		(instances
+			(project "DemoGit"
+				(path "/47592ec3-9c69-46c5-a8c2-f085c078fc65"
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
